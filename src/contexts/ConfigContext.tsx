@@ -182,11 +182,11 @@ const DEFAULT_CONFIG = {
                 "label": "Hajj Packages",
                 "items": [
                     {
-                        "name": "Deluxe Hajj – Shifting",
+                        "name": "Premium Hajj – Shifting",
                         "duration": "39 Days",
-                        "departure": "28 April 2026",
+                        "departure": "10 May 2027",
                         "price": "₹7,50,000+",
-                        "zone": "Category B (Premium)",
+                        "zone": "Category C (Premium)",
                         "featured": false,
                         "features": [
                             "Direct Return Flights",
@@ -202,9 +202,9 @@ const DEFAULT_CONFIG = {
                     {
                         "name": "Super Deluxe Hajj – Non Shifting",
                         "duration": "19 Days",
-                        "departure": "17 May 2026",
-                        "price": "₹6,70,000+",
-                        "zone": "Category B (Premium)",
+                        "departure": "10 May 2027",
+                        "price": "₹6,50,000+",
+                        "zone": "Category C (Premium)",
                         "featured": true,
                         "features": [
                             "Direct Return Flights (BOM–JED–BOM)",
